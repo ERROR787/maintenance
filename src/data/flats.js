@@ -1,0 +1,17 @@
+export const initialFlats = [
+  { id: "101", residentName: "Rajesh Kumar", pendingMonths: ["November 2025", "December 2025", "January 2026", "February 2026"] },
+  { id: "102", residentName: "Priya Sharma", pendingMonths: ["February 2026", "March 2026"] },
+  { id: "103", residentName: "Amit Patel", pendingMonths: ["October 2025", "November 2025", "December 2025", "January 2026", "February 2026", "March 2026"] },
+  { id: "104", residentName: "Sunita Reddy", pendingMonths: ["March 2026"] },
+  { id: "105", residentName: "Vikram Singh", pendingMonths: [] },
+  { id: "201", residentName: "Anita Desai", pendingMonths: ["January 2026", "February 2026"] },
+  { id: "202", residentName: "Karan Mehta", pendingMonths: ["March 2026"] },
+  { id: "203", residentName: "Neha Gupta", pendingMonths: ["January 2026", "February 2026", "March 2026"] },
+  { id: "204", residentName: "Sanjay Verma", pendingMonths: [] },
+  { id: "205", residentName: "Deepa Nair", pendingMonths: ["February 2026", "March 2026"] },
+  { id: "301", residentName: "Rahul Joshi", pendingMonths: ["March 2026"] },
+  { id: "302", residentName: "Kavita Iyer", pendingMonths: ["December 2025", "January 2026", "February 2026", "March 2026"] },
+  { id: "303", residentName: "Arun Rao", pendingMonths: [] },
+  { id: "304", residentName: "Meera Shah", pendingMonths: ["February 2026", "March 2026"] },
+  { id: "305", residentName: "Vijay Menon", pendingMonths: ["March 2026"] },
+];

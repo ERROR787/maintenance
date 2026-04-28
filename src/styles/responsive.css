@@ -1,0 +1,28 @@
+@media (max-width: 520px) {
+  .page-shell {
+    align-items: start;
+    padding: 14px 10px 22px;
+  }
+
+  .payment-tool {
+    padding: 18px 14px;
+  }
+
+  .payment-tool__header {
+    margin-bottom: 20px;
+  }
+
+  .info-row,
+  .detail-row {
+    align-items: flex-start;
+  }
+
+  .modal-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .month-chip {
+    font-size: 0.82rem;
+    padding: 7px 10px;
+  }
+}
